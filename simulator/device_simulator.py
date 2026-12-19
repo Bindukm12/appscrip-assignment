@@ -32,10 +32,17 @@ class Buffer:
         return []
 
     def _save(self):
-        tmp = self.path + ".tmp"
-        with open(tmp, "w") as f:
-            json.dump(self.events, f)
-        os.replace(tmp, self.path)
+        # OneDrive/antivirus can briefly lock the file on Windows, so retry a few times
+        for _ in range(15):
+            try:
+                tmp = self.path + ".tmp"
+                with open(tmp, "w") as f:
+                    json.dump(self.events, f)
+                os.replace(tmp, self.path)
+                return
+            except PermissionError:
+                time.sleep(0.2)
+        log("WARNING: could not save buffer file (file locked), events are kept in memory")
 
     def add(self, event):
         self.events.append(event)
