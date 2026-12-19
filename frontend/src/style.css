@@ -1,0 +1,17 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f8; color: #1d2733; }
+.app { max-width: 1100px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.live.on { color: #1a9a4a; } .live.off { color: #d93025; }
+.error { background: #fde8e8; padding: 8px 12px; border-radius: 6px; margin: 8px 0; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 12px 0; }
+.card { background: #fff; padding: 14px; border-radius: 8px; text-align: center; }
+.num { font-size: 28px; font-weight: 700; }
+section { background: #fff; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e5e9ee; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e5e9ee; }
+.badge.online, .badge.sent, .badge.resolved { background: #d6f3e0; }
+.badge.offline, .badge.open, .badge.failed { background: #fde0e0; }
+.badge.acknowledged, .badge.pending { background: #fff2cc; }
+.details { background: #f8fafc; }
+button { cursor: pointer; }

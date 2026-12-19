@@ -1,0 +1,8 @@
+del backend\dockerignore
+@"
+**/*venv*
+**/__pycache__
+**/*.pyc
+.env
+"@ | Set-Content -Encoding ascii backend\.dockerignore
+type backend\.dockerignore
