@@ -138,6 +138,7 @@ MAILERS = {
 
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
+    'https://bindukm12.github.io',
     'https://legendary-guide-9779v5rgpgg6cp5jv-5173.app.github.dev',
 ]
 
