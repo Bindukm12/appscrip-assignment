@@ -1,7 +1,7 @@
 import axios from "axios";
 
-export const WS_URL = "ws://localhost:8000/ws/operations/";
-const http = axios.create({ baseURL: "http://localhost:8000/api" });
+export const WS_URL = "wss://legendary-guide-9779v5rgpgg6cp5jv-8000.app.github.dev/ws/operations/";
+const http = axios.create({ baseURL: "https://legendary-guide-9779v5rgpgg6cp5jv-8000.app.github.dev/api" });
 
 export const getDevices = () => http.get("/devices/").then((r) => r.data);
 export const getEvents = () => http.get("/events/").then((r) => r.data);
