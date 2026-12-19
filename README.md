@@ -1,5 +1,7 @@
 # Real-Time Operations Platform
+**Live demo:** [Open the dashboard](https://legendary-guide-9779v5rgpgg6cp5jv-5173.app.github.dev)
 
+> The demo runs on a GitHub Codespace, so it's only available while the Codespace is running. If the link doesn't open, run the project locally with the steps in [Quick start](#quick-start).
 Devices send events to a Django REST API. Events are stored in MySQL, processed by Celery workers that evaluate operator-defined rules, and turned into incidents and notifications. A React dashboard shows devices, events and incidents live over WebSockets. A Python simulator demonstrates event generation, disconnection, offline buffering, reconnection and replay.
 
 Stack: Python, Django, Django REST Framework, MySQL 8, Celery, Redis, Django Channels, React + Vite, Docker Compose.
